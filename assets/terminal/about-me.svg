@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 370" width="1000" height="370" role="img" aria-label="Prajin M Developer Terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E19"/>
+      <stop offset="100%" stop-color="#0D1B2A"/>
+    </linearGradient>
+    <linearGradient id="termHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1B2A"/>
+      <stop offset="100%" stop-color="#112236"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Terminal Frame -->
+  <rect x="2" y="2" width="996" height="366" rx="12" fill="url(#termBg)" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <path d="M 2 14 Q 2 2 14 2 L 986 2 Q 998 2 998 14 L 998 40 L 2 40 Z" fill="url(#termHeader)"/>
+  <line x1="2" y1="40" x2="998" y2="40" stroke="#22D3EE" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Window Controls -->
+  <circle cx="24" cy="21" r="6" fill="#EF4444"/>
+  <circle cx="44" cy="21" r="6" fill="#F59E0B"/>
+  <circle cx="64" cy="21" r="6" fill="#4ADE80"/>
+
+  <!-- Title -->
+  <text x="500" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#94A3B8">
+    prajin@dev: ~/profile — zsh
+  </text>
+
+  <!-- Terminal Lines -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5">
+    <!-- Line 1 -->
+    <text x="28" y="76" fill="#4ADE80" font-weight="600">prajin@dev:~$</text>
+    <text x="154" y="76" fill="#22D3EE">whoami</text>
+    <text x="28" y="99" fill="#F1F5F9">Prajin M — Software &amp; AI Developer</text>
+
+    <!-- Line 2 -->
+    <text x="28" y="132" fill="#4ADE80" font-weight="600">prajin@dev:~$</text>
+    <text x="154" y="132" fill="#22D3EE">current_role</text>
+    <text x="28" y="155" fill="#F1F5F9">Software Developer Intern @ Zenvlo (Remote)</text>
+
+    <!-- Line 3 -->
+    <text x="28" y="188" fill="#4ADE80" font-weight="600">prajin@dev:~$</text>
+    <text x="154" y="188" fill="#22D3EE">education</text>
+    <text x="28" y="211" fill="#F1F5F9">B.E. Computer Science and Engineering · GCT Coimbatore (2023–2027)</text>
+
+    <!-- Line 4 -->
+    <text x="28" y="244" fill="#4ADE80" font-weight="600">prajin@dev:~$</text>
+    <text x="154" y="244" fill="#22D3EE">engineering_focus</text>
+    <text x="28" y="267" fill="#94A3B8">Backend Engineering | Full-Stack Systems | Applied AI &amp; RAG</text>
+
+    <!-- Line 5 -->
+    <text x="28" y="300" fill="#4ADE80" font-weight="600">prajin@dev:~$</text>
+    <text x="154" y="300" fill="#22D3EE">currently_learning</text>
+    <text x="28" y="323" fill="#94A3B8">System Design | Distributed Systems | Multi-Tenant SaaS</text>
+
+    <!-- Prompt + blinking cursor -->
+    <text x="28" y="350" fill="#4ADE80" font-weight="600">prajin@dev:~$</text>
+    <rect x="154" y="337" width="9" height="16" rx="1" fill="#4ADE80">
+      <animate attributeName="opacity" values="1;1;0;0;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
